@@ -25,6 +25,7 @@ def main():
     text = excuse()
     assert text and text.strip(), "empty excuse"
     assert len(text) <= 200, f"excuse too long for the gate: {len(text)} chars"
+    assert len(text.split()) <= 30, f"excuse too long for the brief: {len(text.split())} words"
     os.makedirs(OUT_DIR, exist_ok=True)
     with open(os.path.join(OUT_DIR, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(text)
