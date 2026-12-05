@@ -1,0 +1,1 @@
+Deadline's a vibe, not a timestamp - I was still refactoring the test that would've proven it, and my context window ate the calendar. Ship it anyway?
